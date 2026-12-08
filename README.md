@@ -7,6 +7,7 @@ a 0-100 risk score, a confidence level, the exact reasons, and what to do next.
 ```
 pip install -r requirements.txt
 copy .env.example .env        (Mac/Linux: cp .env.example .env)   then put your VirusTotal key in .env
+The virusTotal API key is mandatory
 python server.py              ->  open http://127.0.0.1:8000 (if any error in 8000 use port 5050)
 ```
 No Node/npm needed. The UI is one file (`static/index.html`) served by `server.py`.
